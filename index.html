@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme:'dark'>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -26,6 +26,27 @@
           <button onclick="inputSearch()" class="btn btn-error text-white">
             Search
           </button>
+        </div>
+      </section>
+      <!-- details modal section  -->
+      <section>
+        <div>
+          <dialog id="my_modal_5" class="modal">
+            <div id="details-modal" class="modal-box">
+              <form method="dialog">
+                <button class="btn btn-error">Close</button>
+              </form>
+            </div>
+          </dialog>
+        </div>
+      </section>
+      <!-- loading spinner section  -->
+      <section>
+        <div
+          id="loading-spinner"
+          class="hidden flex items-center justify-center mt-20"
+        >
+          <span class="loading loading-dots loading-xl size-20"></span>
         </div>
       </section>
       <!-- Card section  -->
